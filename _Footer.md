@@ -1,0 +1,1 @@
+Aim of this repo is to implement some of the classic algorithms in C++ programming language.
